@@ -1,0 +1,39 @@
+Index
+ · HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MochaMood</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+ 
+    <header class="logo"><img src="cup.png" alt="">MochaMood</header>
+    <h1>How are you<br>feeling <span>today?</span></h1>
+    <p class="subtitle">Sip, share, and track with your little<br>coffee AI companion.</p>
+ 
+    <button class="stage" id="bunny" aria-label="Say hi to the bunny">
+      <img src="bunny.png" alt="Cute bunny holding a cup of coffee">
+    </button>
+ 
+    <p class="bubble" id="bubble" aria-live="polite">I feel cozy ☕</p>
+ 
+    <div class="moods" role="group" aria-label="Choose your mood">
+      <button data-text="I feel excited 🤩" aria-pressed="false" aria-label="Excited"><img src="mood1.png" alt=""></button>
+      <button data-text="I feel cozy ☕" aria-pressed="true" aria-label="Cozy"><img src="mood2.png" alt=""></button>
+      <button data-text="I feel sleepy 😴" aria-pressed="false" aria-label="Sleepy"><img src="mood3.png" alt=""></button>
+      <button data-text="I feel sad 🥺" aria-pressed="false" aria-label="Sad"><img src="mood4.png" alt=""></button>
+      <button data-text="I feel calm 🍃" aria-pressed="false" aria-label="Calm"><img src="mood5.png" alt=""></button>
+    </div>
+ 
+    <button class="start" id="start" onclick="location.href='page2.html'">Get Started →</button>
+    <div class="indicator" aria-hidden="true"></div>
+    <div id="sparkles" aria-hidden="true"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

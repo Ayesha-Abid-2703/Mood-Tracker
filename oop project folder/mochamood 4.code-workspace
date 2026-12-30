@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../mochamood"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "oop project folder"
+	}
+}

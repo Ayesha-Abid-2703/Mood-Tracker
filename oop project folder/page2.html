@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MochaMood - Your Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="page2.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <a class="back" href="index.html" aria-label="Back">‹</a>
+      <div class="logo"><img src="p2-logo.png" alt="">MochaMood</div>
+      <span class="step">02 / 05</span>
+    </header>
+
+    <section class="intro">
+      <span class="tag">YOUR LITTLE COFFEE CORNER ☕</span>
+      <h1>Let’s make a little<br>room for <em>you.</em></h1>
+      <p>No perfect words needed.<br>Just tell us what’s on your mind. ♡</p>
+    </section>
+    <img class="big-cup" src="p2-cup.png" alt="Steaming cup of coffee">
+
+    <section class="card mind">
+      <h2><i>✦</i>What’s on your mind?</h2>
+      <p>Let your thoughts flow freely.</p>
+      <div class="box">
+        <span>✎</span>
+        <textarea id="thought" maxlength="500" placeholder="Today feels a little different because..." aria-label="What is on your mind"></textarea>
+      </div>
+      <small><span id="count">0</span> / 500</small>
+    </section>
+
+    <section class="card feelings">
+      <h2><i>♡</i>Pick your feeling</h2>
+      <p>Which one feels closest right now?</p>
+      <div class="moods">
+        <button class="mood" data-mood="Happy" aria-pressed="false"><img src="p2-mood1.png" alt="">Excited</button>
+        <button class="mood" data-mood="Cozy" aria-pressed="true"><img src="p2-mood2.png" alt="">Cozy</button>
+        <button class="mood" data-mood="Tired" aria-pressed="false"><img src="p2-mood3.png" alt="">Sleepy</button>
+        <button class="mood" data-mood="Sad" aria-pressed="false"><img src="p2-mood4.png" alt="">Sad</button>
+        <button class="mood" data-mood="Calm" aria-pressed="false"><img src="p2-mood5.png" alt="">Calm</button>
+      </div>
+    </section>
+
+    <aside class="reminder">
+      <img src="p2-small-cup.png" alt="">
+      <div>
+        <h3>A little reminder</h3>
+        <p id="note">You don’t have to figure everything out today.<br>One little moment at a time. ♡</p>
+      </div>
+    </aside>
+
+    <button class="continue" id="continue">Continue to your space →</button>
+    <footer><b>♥</b>Made with warmth, just for you ♡</footer>
+  </main>
+  <script src="page2.js"></script>
+</body>
+</html>

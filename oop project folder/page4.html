@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MochaMood - Your Space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="page4.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <a class="round" href="page3.html" aria-label="Back">‹</a>
+      <div class="logo"><img src="p3-logo.png" alt="">MochaMood</div>
+      <span class="round step">04 / 05</span>
+    </header>
+
+    <h1>Your cozy <em>space</em> 🌸</h1>
+
+    <section class="card light">
+      <div class="row">
+        <h2>🗓️ Mood Calendar</h2>
+        <div>
+          <button class="tab" id="weekTab" aria-pressed="true">Week</button>
+          <button class="tab" id="monthTab" aria-pressed="false">Month</button>
+        </div>
+      </div>
+      <div class="row">
+        <button class="arrow" id="prev" aria-label="Previous">‹</button>
+        <strong id="period"></strong>
+        <button class="arrow" id="next" aria-label="Next">›</button>
+      </div>
+      <div class="days names"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+      <div class="days" id="calendar"></div>
+    </section>
+
+    <section class="card">
+      <h2>📊 Mood Report</h2>
+      <p id="summary"></p>
+      <div id="report"></div>
+    </section>
+
+    <section class="card">
+      <h2>🕰️ Mood History</h2>
+      <ul id="history"></ul>
+    </section>
+
+    <section class="card">
+      <h2>📔 Mood Journal</h2>
+      <textarea id="note" maxlength="500" placeholder="Write about your day..." aria-label="Journal note"></textarea>
+      <button class="main" id="save">Save note 💗</button>
+      <p id="status" aria-live="polite"></p>
+      <ul id="notes"></ul>
+    </section>
+    <a class="main" href="page5.html">📊 View Mood Report</a>
+    <a class="main" href="index.html">🏠 Back to Home</a>
+  </main>
+  <script src="page4.js"></script>
+</body>
+</html>
